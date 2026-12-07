@@ -1,3 +1,4 @@
+
 .terraform/
 *.tfstate
 *.tfstate.*
@@ -9,5 +10,23 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+
+# Terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Variable files
+*.tfvars
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local CLI configuration
+>>>>>>> e4f2e08 (Initial Terraform infrastructure automtion project)
 .terraformrc
 terraform.rc
